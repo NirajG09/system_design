@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="4vC88xNIjC7ERXu_eqto">
+    <mxGraphModel dx="982" dy="575" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="430" background="#ffffff" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=18;fontStyle=1;fontColor=#000000;" value="Architecture of the Linear Equations ITS" vertex="1">
+          <mxGeometry height="30" width="850" x="62" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="learner" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#E6F4E6;strokeColor=#1F2A44;fontColor=#000000;strokeWidth=2;shadow=0;" value="Learner (web browser UI: HTML/JS)" vertex="1">
+          <mxGeometry height="95" width="150" x="3" y="167" as="geometry" />
+        </mxCell>
+        <mxCell id="flask" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#FFF2DC;strokeColor=#1F2A44;fontColor=#000000;strokeWidth=2;shadow=0;" value="Flask REST API app.py" vertex="1">
+          <mxGeometry height="95" width="170" x="230" y="167" as="geometry" />
+        </mxCell>
+        <mxCell id="tutor" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#DAE8FC;strokeColor=#1F2A44;fontColor=#000000;strokeWidth=2;shadow=0;" value="Tutor module (pathway, question selection, feedback)" vertex="1">
+          <mxGeometry height="95" width="185" x="450" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lmodel" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#DAE8FC;strokeColor=#1F2A44;fontColor=#000000;strokeWidth=2;shadow=0;" value="Learner model (Bayesian Knowledge Tracing, history)" vertex="1">
+          <mxGeometry height="95" width="185" x="450" y="167" as="geometry" />
+        </mxCell>
+        <mxCell id="genai" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#F0E4F5;strokeColor=#1F2A44;fontColor=#000000;strokeWidth=2;shadow=0;" value="Generative AI hint (LLM + guard-rail)" vertex="1">
+          <mxGeometry height="95" width="185" x="450" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="owl" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#FFE6E6;strokeColor=#1F2A44;fontColor=#000000;strokeWidth=2;shadow=0;" value="OWL ontology (Protégé) skills, questions, misconceptions, hints" vertex="1">
+          <mxGeometry height="105" width="135" x="700" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="profile" parent="1" style="whiteSpace=wrap;html=1;fontSize=13;fillColor=#EEEEEE;strokeColor=#1F2A44;fontColor=#000000;strokeWidth=2;shadow=0;" value="learner_profile.owl / JSON" vertex="1">
+          <mxGeometry height="80" width="135" x="700" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="learner" style="edgeStyle=none;html=1;endArrow=classic;strokeWidth=2;strokeColor=#000000;fontFamily=Helvetica;fontSize=11;fontColor=#8B1A1A;fontStyle=2;verticalAlign=bottom;" target="flask" value="HTTP/JSON">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="214" as="sourcePoint" />
+            <mxPoint x="230" y="214" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="flask" style="edgeStyle=none;html=1;endArrow=classic;strokeWidth=2;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="tutor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="flask" style="edgeStyle=none;html=1;endArrow=classic;strokeWidth=2;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lmodel" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="flask" style="edgeStyle=none;html=1;endArrow=classic;strokeWidth=2;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="genai" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="tutor" style="edgeStyle=none;html=1;endArrow=classic;strokeWidth=2;strokeColor=#000000;fontFamily=Helvetica;fontSize=11;fontColor=#8B1A1A;fontStyle=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.15;entryDx=0;entryDy=0;" target="owl" value="query">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="lmodel" style="edgeStyle=none;html=1;endArrow=classic;strokeWidth=2;strokeColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.85;entryDx=0;entryDy=0;" target="owl" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="owl" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeWidth=2;strokeColor=#000000;fontFamily=Helvetica;fontSize=11;fontColor=#8B1A1A;fontStyle=2;align=right;labelPosition=left;verticalLabelPosition=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="profile" value="export">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

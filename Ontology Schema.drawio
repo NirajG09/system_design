@@ -1,0 +1,66 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="9CwO9MQ9UuH6yQOOY_P9">
+    <mxGraphModel dx="1246" dy="575" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="880" pageHeight="490" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;fontFamily=Inter;" value="Ontology schema (classes, object and data properties)" vertex="1">
+          <mxGeometry height="28" width="500" x="190" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="ann" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#8B1A1A;fontFamily=Inter;" value="hasPrerequisite (transitive, Skill to Skill)" vertex="1">
+          <mxGeometry height="20" width="300" x="40" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="skill1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F3A5F;strokeWidth=2;fontColor=#000000;fontFamily=Inter;fontSize=13;" value="&lt;b&gt;Skill&lt;/b&gt;&lt;br&gt;(Foundation/Intermediate/Advanced)" vertex="1">
+          <mxGeometry height="65" width="195" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="skill1data" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontFamily=Inter;" value="data: skillLabel, skillHint" vertex="1">
+          <mxGeometry height="20" width="165" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="question" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2DC;strokeColor=#1F3A5F;strokeWidth=2;fontColor=#000000;fontFamily=Inter;fontSize=13;" value="&lt;b&gt;Question&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="165" x="360" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="questiondata" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontFamily=Inter;" value="data: questionText, correctAnswer, solutionSteps, difficultyLevel" vertex="1">
+          <mxGeometry height="40" width="165" x="360" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="distractor" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2DC;strokeColor=#1F3A5F;strokeWidth=2;fontColor=#000000;fontFamily=Inter;fontSize=13;" value="&lt;b&gt;DistractorAnswer&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="165" x="680" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="skill2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#1F3A5F;strokeWidth=2;fontColor=#000000;fontFamily=Inter;fontSize=13;" value="&lt;b&gt;Skill&lt;/b&gt; (affected)" vertex="1">
+          <mxGeometry height="65" width="165" x="360" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="misconception" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6E6;strokeColor=#1F3A5F;strokeWidth=2;fontColor=#000000;fontFamily=Inter;fontSize=13;" value="&lt;b&gt;Misconception&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="165" x="680" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="miscdata" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontFamily=Inter;" value="data: remedialHint, misconceptionLabel" vertex="1">
+          <mxGeometry height="20" width="165" x="680" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="learner" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F4E6;strokeColor=#1F3A5F;strokeWidth=2;fontColor=#000000;fontFamily=Inter;fontSize=13;" value="&lt;b&gt;Learner&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="165" x="40" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="mastery" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F4E6;strokeColor=#1F3A5F;strokeWidth=2;fontColor=#000000;fontFamily=Inter;fontSize=13;" value="&lt;b&gt;MasteryRecord&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="165" x="330" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="question" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=2;html=1;fontColor=#8B1A1A;fontStyle=2;fontSize=12;fontFamily=Inter;" target="skill1" value="assessesSkill">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="distractor" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=2;html=1;fontColor=#8B1A1A;fontStyle=2;fontSize=12;fontFamily=Inter;" target="question" value="distractorFor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="distractor" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=2;html=1;fontColor=#8B1A1A;fontStyle=2;fontSize=12;fontFamily=Inter;align=left;" target="misconception" value="indicatesMisconception">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="misconception" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=2;html=1;fontColor=#8B1A1A;fontStyle=2;fontSize=12;fontFamily=Inter;" target="skill2" value="affectsSkill">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="learner" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=2;html=1;fontColor=#8B1A1A;fontStyle=2;fontSize=12;fontFamily=Inter;" target="mastery" value="hasRecord">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="mastery" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=2;html=1;fontColor=#8B1A1A;fontStyle=2;fontSize=12;fontFamily=Inter;align=right;" target="skill1" value="recordForSkill">
+          <mxGeometry relative="1" x="0.1127" y="9" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
